@@ -2,6 +2,6 @@
 int main() {
 
 printf("Hello World.\n");
-printf("My name is Naman.\n");
+printf("My name is Aryan.\n");
 return 0;
 }
